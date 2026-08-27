@@ -620,7 +620,6 @@ The token begins with:
 xoxb-
 ```
 
-> **Security:** Never commit Slack bot tokens, API keys, passwords, or other secrets to GitHub.
 
 ---
 
@@ -871,21 +870,6 @@ Slack provides a practical interface for delivering detection results to analyst
 
 ---
 
-# Future Improvements
-
-Possible next steps for this lab:
-
-* Add brute-force detection based on repeated Event ID `4625` events.
-* Add successful-login correlation using Event ID `4624`.
-* Add MITRE ATT&CK mappings.
-* Enrich source IP addresses with threat-intelligence services.
-* Add alert severity classification.
-* Integrate additional Windows telemetry.
-* Add case management with TheHive.
-* Add analyst acknowledgement and response workflows.
-* Build dashboards for authentication activity.
-* Add detection tuning to reduce false positives.
-* Add multiple Windows endpoints.
 
 ---
 
